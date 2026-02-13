@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Валентинка</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="screen screen--question" id="questionScreen">
+    <div class="card">
+      <h1 class="title">Ты любишь меня?</h1>
+      <div class="buttons">
+        <button class="btn btn--yes" id="yesBtn">Да</button>
+        <button class="btn btn--no" id="noBtn">Нет</button>
+      </div>
+      <p class="hint" id="hint">Попробуй ответить честно 💘</p>
+    </div>
+  </main>
+
+  <main class="screen screen--gallery hidden" id="galleryScreen">
+    <div class="gallery">
+      <div class="gallery__header">
+        <h2 class="gallery__title">Наши моменты ✨</h2>
+        <p class="gallery__subtitle">Листай фотографии</p>
+      </div>
+      <div class="carousel" id="carousel">
+        <button class="carousel__nav" id="prevBtn" aria-label="Предыдущее фото">&#10094;</button>
+        <div class="carousel__viewport">
+          <div class="carousel__track" id="carouselTrack">
+            <figure class="carousel__slide">
+              <img src="photo_2026-02-13 20.08.14.jpeg" alt="Фото 1" />
+            </figure>
+            <figure class="carousel__slide">
+              <img src="photos/photo_2026-02-13 20.08.20.jpeg" alt="Фото 2" />
+            </figure>
+            <figure class="carousel__slide">
+              <img src="photos/photo_2026-02-13 20.08.23.jpeg" alt="Фото 3" />
+            </figure>
+            <figure class="carousel__slide">
+              <img src="photos/photo_2026-02-13 20.08.29.jpeg" alt="Фото 4" />
+            </figure>
+            <figure class="carousel__slide">
+              <img src="photos/photo_2026-02-13 20.08.44.jpeg" alt="Фото 5" />
+            </figure>
+            <figure class="carousel__slide">
+              <img src="photos/photo_2026-02-13 20.09.09.jpeg" alt="Фото 6" />
+            </figure>
+            <figure class="carousel__slide">
+              <img src="photos/photo_2026-02-13 20.09.17.jpeg" alt="Фото 7" />
+            </figure>
+          </div>
+        </div>
+        <button class="carousel__nav" id="nextBtn" aria-label="Следующее фото">&#10095;</button>
+      </div>
+      <div class="gallery__controls">
+        <button class="btn btn--ghost" id="backBtn">Вернуться</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
